@@ -12,6 +12,7 @@
                 <local:ValidationBehaviour />
             </Editor.Behaviors>
         </Editor>
+        <Picker x:Name="ShopPicker" Title="Enter Shop Name"/>
         <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="*" />
@@ -25,7 +26,8 @@
         </Grid>
         
         <ListView x:Name="listView"
-                  Margin="20">
+                  Margin="20"
+                  ItemsSource="{Binding Items}">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <TextCell Detail="{Binding Description}" />
